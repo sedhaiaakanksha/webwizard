@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine Day Card</title>
+
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        background-image: url(./media/img1.png);
+        height: 100vh;
+      }
+      .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        /* border: 1px solid black; */
+      }
+      .card-container {
+        border: 3px solid rgb(209, 51, 124);
+        background-color: rgba(239, 226, 233, 0.983);
+        /* background: linear-gradient(
+          160deg,
+          rgba(246, 241, 210, 0.983),
+          rgba(239, 226, 233, 0.983)
+        ); */
+        width: 300px;
+        height: 450px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 10px;
+      }
+      .img-container {
+        width: 275px;
+        height: 280px;
+        background-color: #fff;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 40px;
+      }
+      .img-container .img {
+        width: 250px;
+      }
+      .btn {
+        display: flex;
+        margin-top: 30px;
+        gap: 40px;
+      }
+      .btn .btn1 {
+        width: 85px;
+        padding: 5px;
+        transition: 0.2s ease-in-out;
+        background-color: rgba(246, 241, 210, 0.983);
+        border: 1px solid rgb(209, 51, 124);
+        border-radius: 5px;
+      }
+
+      .btn .btn1:hover {
+        background-color: rgb(169, 3, 80);
+        color: beige;
+        cursor: pointer;
+      }
+
+      .btn .btn2 {
+        width: 85px;
+        padding: 5px;
+        transition: 0.2s ease-in-out;
+        background-color: rgba(246, 241, 210, 0.983);
+        border: 1px solid rgb(209, 51, 124);
+        border-radius: 5px;
+      }
+
+      .btn .btn2:hover {
+        transform: translate(42px, 50px);
+        background-color: rgb(169, 3, 80);
+        color: beige;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card-container">
+        <div class="img-container">
+          <img class="img" src="./media/image.png" alt="" />
+        </div>
+        <h3>Please Say Yes</h3>
+        <p>Will you be my valentine?????</p>
+        <div class="btn">
+          <button class="btn1" type="submit">YES!💗💞</button>
+          <button class="btn2" type="submit">NO! ❌</button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    const btn1 = document.querySelector(".btn1");
+    btn1.addEventListener("click", (event) => {
+      console.log("Yaayyy");
+      alert("Yaaayyyyyyyyyyyy!!!!!🎉🍾🥳");
+    });
+    const btn2 = document.querySelector(".btn2");
+    while (i < 5)
+      btn2.addEventListener("click", (event) => {
+        btn1.style.width = "90px";
+        i++;
+      });
+  </script>
+</html>
